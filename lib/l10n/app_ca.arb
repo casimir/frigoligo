@@ -315,7 +315,7 @@
     "@readingsettings_title": {
         "description": "The title of the reading settings screen."
     },
-    "save_confirmationTitle": "S’ha desat l’article.",
+    "save_confirmationTitle": "S’ha desat l’article!",
     "@save_confirmationTitle": {
         "description": "The title of the confirmation screen after the article is saved. "
     },
@@ -597,5 +597,63 @@
     "login_demoMode": "Prova la versió de demostració",
     "@login_demoMode": {
         "description": "The action to put the app in demo mode instead of connecting to a server."
+    },
+    "settings_itemAdvanced": "Avançat",
+    "@settings_itemAdvanced": {
+        "description": "The submenu holding advanced/diagnostic settings."
+    },
+    "settings_itemInternetCheckUrl": "URL de verificació d'Internet",
+    "@settings_itemInternetCheckUrl": {
+        "description": "The URL pinged to detect internet connectivity."
+    },
+    "sync_statusAllGood": "Actualitzat",
+    "@sync_statusAllGood": {
+        "description": "Sync indicator status: everything is synced."
+    },
+    "sync_statusSyncing": "Sincronitzant…",
+    "@sync_statusSyncing": {
+        "description": "Sync indicator status: sync in progress."
+    },
+    "sync_statusNoInternet": "Sense conexió a internet",
+    "@sync_statusNoInternet": {
+        "description": "Sync indicator status: device is offline."
+    },
+    "sync_statusServerUnreachable": "El servidor no és accessible",
+    "@sync_statusServerUnreachable": {
+        "description": "Sync indicator status: server could not be reached."
+    },
+    "sync_statusError": "Error de sincronització",
+    "@sync_statusError": {
+        "description": "Sync indicator status: an error occurred during sync."
+    },
+    "sync_statusAuthFailure": "Es requereix autenticació",
+    "@sync_statusAuthFailure": {
+        "description": "Sync indicator status: credentials need to be refreshed."
+    },
+    "sync_neverSynced": "No s'ha sincronitzat mai",
+    "@sync_neverSynced": {
+        "description": "Sync indicator: shown when no sync has ever completed."
+    },
+    "sync_lastSynced": "Darrera sincronització {relativeTime}",
+    "@sync_lastSynced": {
+        "description": "Sync indicator: relative time of last successful sync.",
+        "placeholders": {
+            "relativeTime": {
+                "type": "String"
+            }
+        }
+    },
+    "sync_pendingCount": "{count} pendents",
+    "@sync_pendingCount": {
+        "description": "Sync detail: number of items waiting to sync.",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    },
+    "sync_retry": "Torna a intentar-ho",
+    "@sync_retry": {
+        "description": "Sync detail action: retry a failed sync."
     }
 }
