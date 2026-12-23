@@ -362,7 +362,7 @@ class AppLocalizationsCa extends AppLocalizations {
   String get readingsettings_title => 'Paràmetres del text';
 
   @override
-  String get save_confirmationTitle => 'S’ha desat l’article.';
+  String get save_confirmationTitle => 'S’ha desat l’article!';
 
   @override
   String save_dubiousUrlMessage(String url) {
@@ -474,13 +474,13 @@ class AppLocalizationsCa extends AppLocalizations {
       'La memòria cau local se suprimirà i es recuperarà del servidor un cop més.';
 
   @override
-  String get settings_itemAdvanced => 'Advanced';
+  String get settings_itemAdvanced => 'Avançat';
 
   @override
   String get settings_itemAppearance => 'Aspecte';
 
   @override
-  String get settings_itemInternetCheckUrl => 'Internet check URL';
+  String get settings_itemInternetCheckUrl => 'URL de verificació d\'Internet';
 
   @override
   String get settings_itemAbout => 'Quant a';
@@ -546,36 +546,36 @@ class AppLocalizationsCa extends AppLocalizations {
   }
 
   @override
-  String get sync_statusAllGood => 'Up to date';
+  String get sync_statusAllGood => 'Actualitzat';
 
   @override
-  String get sync_statusSyncing => 'Syncing…';
+  String get sync_statusSyncing => 'Sincronitzant…';
 
   @override
-  String get sync_statusNoInternet => 'No internet connection';
+  String get sync_statusNoInternet => 'Sense conexió a internet';
 
   @override
-  String get sync_statusServerUnreachable => 'Server unreachable';
+  String get sync_statusServerUnreachable => 'El servidor no és accessible';
 
   @override
-  String get sync_statusError => 'Sync error';
+  String get sync_statusError => 'Error de sincronització';
 
   @override
-  String get sync_statusAuthFailure => 'Authentication required';
+  String get sync_statusAuthFailure => 'Es requereix autenticació';
 
   @override
-  String get sync_neverSynced => 'Never synced';
+  String get sync_neverSynced => 'No s\'ha sincronitzat mai';
 
   @override
   String sync_lastSynced(String relativeTime) {
-    return 'Last synced $relativeTime';
+    return 'Darrera sincronització $relativeTime';
   }
 
   @override
   String sync_pendingCount(int count) {
-    return '$count pending';
+    return '$count pendents';
   }
 
   @override
-  String get sync_retry => 'Retry';
+  String get sync_retry => 'Torna a intentar-ho';
 }

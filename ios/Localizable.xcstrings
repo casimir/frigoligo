@@ -13979,7 +13979,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "S’ha desat l’article."
+            "value" : "S’ha desat l’article!"
           }
         },
         "cs" : {
@@ -19022,7 +19022,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Advanced"
+            "value" : "Avançat"
           }
         },
         "cs" : {
@@ -19598,7 +19598,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Internet check URL"
+            "value" : "URL de verificació d'Internet"
           }
         },
         "cs" : {
@@ -21326,7 +21326,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Last synced %@"
+            "value" : "Darrera sincronització %@"
           }
         },
         "cs" : {
@@ -21470,7 +21470,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Never synced"
+            "value" : "No s'ha sincronitzat mai"
           }
         },
         "cs" : {
@@ -21614,7 +21614,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld pending"
+            "value" : "%lld pendents"
           }
         },
         "cs" : {
@@ -21758,7 +21758,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Retry"
+            "value" : "Torna a intentar-ho"
           }
         },
         "cs" : {
@@ -21902,7 +21902,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Up to date"
+            "value" : "Actualitzat"
           }
         },
         "cs" : {
@@ -22046,7 +22046,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Authentication required"
+            "value" : "Es requereix autenticació"
           }
         },
         "cs" : {
@@ -22190,7 +22190,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sync error"
+            "value" : "Error de sincronització"
           }
         },
         "cs" : {
@@ -22334,7 +22334,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "No internet connection"
+            "value" : "Sense conexió a internet"
           }
         },
         "cs" : {
@@ -22478,7 +22478,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Server unreachable"
+            "value" : "El servidor no és accessible"
           }
         },
         "cs" : {
@@ -22622,7 +22622,7 @@
         "ca" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Syncing…"
+            "value" : "Sincronitzant…"
           }
         },
         "cs" : {
